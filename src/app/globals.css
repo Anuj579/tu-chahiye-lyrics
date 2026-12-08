@@ -25,3 +25,7 @@ body {
   color: var(--foreground);
   font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 }
+
+::-webkit-scrollbar{
+  display: none;
+}
