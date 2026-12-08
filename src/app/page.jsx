@@ -99,7 +99,7 @@ export default function App() {
   }, []);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#160F1C] text-[#F9E8E8] overflow-hidden select-none">
+    <div className="relative w-full bg-[#160F1C] text-[#F9E8E8] overflow-hidden select-none">
 
       {AUDIO_SRC && (
         <audio
