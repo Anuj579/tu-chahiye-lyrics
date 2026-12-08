@@ -4,7 +4,7 @@ import { Heart, Volume2, VolumeX } from 'lucide-react';
 const LYRICS_DATA = [
   { id: 1, topText: "Tu chahiye,", accentText: "tu chahiye", time: 0.3 },
   { id: 2, topText: "Shaam o subah", accentText: "tu chahiye", time: 3.2 },
-  { id: 3, topText: "Tu chahiye,", accentText: "tu chahiye", time: 7 },
+  { id: 3, topText: "Tu chahiye,", accentText: "tu chahiye", time: 6.8 },
   { id: 4, topText: "Har martaba", accentText: "tu chahiye", time: 10.5 },
 ];
 
