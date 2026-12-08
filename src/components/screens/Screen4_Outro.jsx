@@ -11,7 +11,7 @@ export function Screen4_Outro({ onReplay }) {
       transition={{ duration: 0.55, ease: [0.25, 0.1, 0.25, 1] }}
       className="flex flex-col items-center justify-center min-h-screen w-full max-w-xl mx-auto px-6 py-12 text-center"
     >
-      <div>
+      <div className='min-h-46 sm:min-h-62'>
         <img src="couple.avif" alt="" className='w-55 sm:w-75' />
       </div>
 
