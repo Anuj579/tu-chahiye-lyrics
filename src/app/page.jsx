@@ -120,7 +120,7 @@ export default function App() {
 
       <DreamyBackground />
 
-      <main className="relative z-10 min-h-screen w-full flex flex-col justify-center">
+      <main className="relative z-10 w-full flex flex-col justify-center">
         <AnimatePresence mode="wait">
           {currentScreen === 1 && (
             <Screen1_Intro key="intro" onNext={() => setCurrentScreen(2)} />
